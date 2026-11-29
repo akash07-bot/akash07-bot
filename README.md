@@ -1,123 +1,98 @@
 
-<!--
-  AKASH CHAUHAN — TERMINAL THEME
-  Black background / red accent / animated typing
--->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F71C3A&width=435&lines=hello%2C+my+name+is+Akash+chauhan;i+am+a+SAAS+DEVELOPER+FROM+INDIA)](https://git.io/typing-svg)
 
-<div align="center">
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=akash07-bot&label=Profile%20views&color=0e75b6&style=flat" alt="akash07-bot" />
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=20" />
+<p align="left">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=akash07-bot" alt="akash07-bot" />
+  </a>
+</p>
 
-<br/>
+<p align="left">
+  <a href="https://twitter.com/" target="blank">
+    <img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" />
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=26&duration=2800&pause=900&color=FF3333&center=true&vCenter=true&width=750&lines=akash+chauhan;SaaS+Developer+%7C+India;Building+0clips;Turning+ideas+into+software." alt="Akash Chauhan — animated introduction" />
+- 🔭 I’m currently working on [ONE OF THE SAAS PROJECT](https://github.com/akash07-bot/0clips.git)
 
-<br/>
+- 💬 Ask me about **PYTHON,HTML,JAVA**
 
-<code>SOFTWARE ENGINEERING / PRODUCT BUILDING / SAAS</code>
+- 📫 How to reach me **chauhan.akash000003@gmail.com**
 
-<br/><br/>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://linkedin.com/in/www.linkedin.com/in/akash-chauhan-394931356" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Akash Chauhan LinkedIn" height="30" width="40" />
+  </a>
+  <a href="https://www.youtube.com/@akashchauhan" target="blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="Akash Chauhan YouTube" height="30" width="40" />
+  </a>
+</p>
 
-<img src="https://komarev.com/ghpvc/?username=akash07-bot&style=flat-square&color=111111&label=VISITORS" alt="Profile visitors" />
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
+  </a>
+  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
+  </a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
+  </a>
+  <a href="https://cloud.google.com" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/>
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  </a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
+  </a>
+  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
+  </a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
+  </a>
+  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+  </a>
+  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
+  </a>
+  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
+  </a>
+  <a href="https://www.python.org" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  </a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  </a>
+  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
+  </a>
+  <a href="https://unity.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/>
+  </a>
+</p>
 
-</div>
+<p>
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akash07-bot&show_icons=true&locale=en&layout=compact" alt="akash07-bot" />
+</p>
 
-<br/>
+<p>
+  &nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akash07-bot&show_icons=true&locale=en" alt="akash07-bot" />
+</p>
 
-```bash
-┌──(akash㉿github)-[~]
-└─$ whoami
-```
-
-```text
-NAME      : Akash Chauhan
-ROLE      : SaaS Developer
-LOCATION  : India
-FOCUS     : Building useful digital products
-PROJECT   : 0clips
-STATUS    : Learning. Building. Improving.
-```
-
-```bash
-└─$ cat /etc/manifesto
-```
-
-> I build, experiment, and turn ideas into working software.
-> Interested in technology, product development, and the process of shipping something real.
-
----
-
-### `01 / CURRENTLY BUILDING`
-
-```text
-[ ACTIVE ]  0clips
-```
-
-Working on **[0clips](https://github.com/akash07-bot/0clips)** — a project focused on turning an idea into a usable product.
-
-```bash
-└─$ cat interests.txt
-```
-
-- SaaS products and software development
-- Python, Java, HTML, and web technologies
-- Building projects and learning by doing
-
----
-
-### `02 / TECH STACK`
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react,nextjs,nodejs,mongodb,mysql,git,github,linux&theme=dark&perline=7" alt="Technologies and tools" />
-
-</div>
-
----
-
-### `03 / GITHUB ANALYTICS`
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=akash07-bot&show_icons=true&hide_border=true&bg_color=000000&title_color=FF3333&text_color=CCCCCC&icon_color=FF3333&include_all_commits=true" alt="GitHub statistics" />
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash07-bot&layout=compact&hide_border=true&bg_color=000000&title_color=FF3333&text_color=CCCCCC" alt="Most used programming languages" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=akash07-bot&hide_border=true&background=000000&ring=FF3333&fire=FF3333&currStreakLabel=FF3333&sideLabels=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" alt="Contribution streak" />
-
-</div>
-
----
-
-### `04 / CONNECT`
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/akash-chauhan-394931356/">
-  <img src="https://img.shields.io/badge/LINKEDIN-111111?style=flat-square&logo=linkedin&logoColor=FF3333" alt="LinkedIn" />
-</a>
-&nbsp;
-<a href="https://github.com/akash07-bot">
-  <img src="https://img.shields.io/badge/GITHUB-111111?style=flat-square&logo=github&logoColor=FF3333" alt="GitHub" />
-</a>
-&nbsp;
-<a href="mailto:chauhan.akash000003@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-111111?style=flat-square&logo=gmail&logoColor=FF3333" alt="Email" />
-</a>
-
-<br/><br/>
-
-<code>chauhan.akash000003@gmail.com</code>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=3500&pause=1200&color=FF3333&center=true&vCenter=true&width=480&lines=%24+keep_building; process.exit(0)%3B+%2F%2F+never+stop+learning" alt="Animated terminal footer" />
-
-<br/>
-
-<sub>END OF FILE // BUILT WITH CURIOSITY</sub>
-
-</div>
-
+<p>
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=akash07-bot&" alt="akash07-bot" />
+</p>
