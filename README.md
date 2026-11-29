@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I'm Akash Chauhan</h1>
-<h3 align="center">A passionate SAAS developerfrom India</h3>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F71C3A&width=435&lines=hello%2C+my+name+is+Akash+chauhan;i+am+a+SAAS+DEVELOPER+FROM+INDIA)](https://git.io/typing-svg)
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=akash07-bot&label=Profile%20views&color=0e75b6&style=flat" alt="akash07-bot" /> </p>
 
